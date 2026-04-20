@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://homeownhub.com/sitemap-index.xml
